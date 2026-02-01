@@ -1,0 +1,4 @@
+src/auto-backup-lib.sh usr/share/auto-backup-world
+src/auto-backup.conf etc/auto-backup-world
+src/auto-backup usr/bin
+man/man1/auto-backup.1 usr/share/man/man1

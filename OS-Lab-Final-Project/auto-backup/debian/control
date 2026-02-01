@@ -1,0 +1,14 @@
+Source: auto-backup
+Section: utils
+Priority: optional
+Maintainer: هانی انوری <hani.anvr@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://github.com/hani.anvari/auto-backup
+Rules-Requires-Root: no
+
+Package: auto-backup
+Architecture: all
+Depends: ${misc:Depends}, bash
+Description: ابزار پشتیبان‌گیری خودکار برای لینوکس
+ این ابزار بک‌آپ خودکار از یک مسیر مشخص را با فشرده‌سازی tar.gz ایجاد می‌کند.

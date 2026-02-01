@@ -1,0 +1,15 @@
+#!/usr/bin/make -f
+
+export DH_VERBOSE = 1
+
+%:
+	dh $@
+
+override_dh_auto_install:
+	$(MAKE) install DESTDIR=$(CURDIR)/debian/auto-backup PREFIX=/usr
+
+override_dh_fixperms:
+	dh_fixperms
+	chmod 755 $(CURDIR)/debian/auto-backup-/usr/bin/auto-backup
+	chmod 644 $(CURDIR)/debian/auto-backup/usr/share/auto-backup/auto-backup-lib.sh
+	chmod 644 $(CURDIR)/debian/auto-backup/etc/auto-backup/auto-backup.conf

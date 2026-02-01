@@ -1,0 +1,24 @@
+#!/bin/bash
+# auto-backup - Main scheduler command
+# Part of auto-backup package
+
+source "$(dirname "$0")/auto-backup-lib.sh"
+
+if [[ "$1" == "--help" ]]; then
+    show_help
+    exit 0
+fi
+
+if [[ "$1" == "--version" ]]; then
+    show_version
+    exit 0
+fi
+
+# Setup cron (bonus)
+if [[ "$1" == "--setup-cron" ]]; then
+    setup_cron
+    exit 0
+fi
+
+# Run backup
+backup_source

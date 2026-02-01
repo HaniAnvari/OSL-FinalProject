@@ -1,0 +1,29 @@
+.TH AUTO-BACKUP 1 "2026-01-16" "auto-backup 1.0.0" "User Commands"
+.SH NAME
+auto-backup \- ابزار پشتیبان‌گیری خودکار برای لینوکس
+.SH SYNOPSIS
+.B auto-backup
+[options]
+.SH DESCRIPTION
+این ابزار بک‌آپ خودکار از یک مسیر مشخص را با فشرده‌سازی tar.gz ایجاد می‌کند.
+.SH OPTIONS
+.TP
+.B \-\-help
+نمایش راهنما.
+.TP
+.B \-\-version
+نمایش نسخه ابزار.
+.TP
+.B \-\-setup-cron
+تنظیم cron برای اجرای خودکار هر شب ساعت 2 صبح.
+.SH EXAMPLES
+.B auto-backup
+اجرا دستی بک‌آپ.
+.SH CONFIGURATION
+فایل پیکربندی: /src/auto-backup.conf
+محتوای فایل:
+.PP
+SOURCE_DIR="/مسیر/منبع"
+DEST_DIR="/مسیر/مقصد"
+.SH AUTHOR
+نویسنده: هانی انوری، سعید رزاقی، محمدرضا گنجی، نوید باقریان
